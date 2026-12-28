@@ -37,7 +37,6 @@
   <img src="https://img.shields.io/badge/Best_ROC--AUC-0.999-0EA5E9?style=flat-square&labelColor=0F172A" alt="0.999 Best ROC-AUC"/>
   <img src="https://img.shields.io/badge/Evaluation_Set-1%2C083_MRIs-0891B2?style=flat-square&labelColor=0F172A" alt="1,083 MRI Samples"/>
   <img src="https://img.shields.io/badge/Classes-4_Categories-6366F1?style=flat-square&labelColor=0F172A" alt="4 Classes"/>
-  <img src="https://img.shields.io/badge/Author-Yogesh_Waghmare-334155?style=flat-square&labelColor=0F172A&logo=github&logoColor=white" alt="Author"/>
 </p>
 
 <!-- Tech Stack Badges -->
@@ -53,11 +52,6 @@
 </p>
 
 <!-- Author CTA -->
-<p>
-  <a href="https://github.com/Yogesh-w7">
-    <img src="https://img.shields.io/badge/VIEW_GITHUB_PROFILE-Yogesh--w7-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
-  </a>
-</p>
 
 </div>
 
@@ -270,12 +264,12 @@
 
 <div align="center">
 
-### **Yogesh Waghmare**
+### **Sharduli Kadam**
 *Computer Science Engineering Graduate · AI/ML · Deep Learning · Full-Stack Development*
 
 <p>
-  <a href="https://github.com/Yogesh-w7">
-    <img src="https://img.shields.io/badge/GitHub-Yogesh--w7-0F172A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+  <a href="https://github.com/shardulikadam">
+    <img src="https://img.shields.io/badge/GitHub-shardulikadam-0F172A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
   </a>
 </p>
 
